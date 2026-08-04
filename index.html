@@ -1,1 +1,217 @@
-<html><head><link rel='stylesheet' href='assets/css/styles.css'><title>GotMoldTwo</title></head><body><header><h1>GotMoldTwo</h1><nav><a href='pages/what-is-mold.html'>What Is Mold</a> <a href='pages/is-mold-dangerous.html'>Is Mold Dangerous</a> <a href='pages/why-do-i-have-mold.html'>Why Do I Have Mold</a> <a href='pages/how-to-test-for-mold.html'>How To Test For Mold</a> <a href='pages/can-i-remove-mold.html'>Can I Remove Mold</a> <a href='pages/prevent-mold.html'>Prevent Mold</a> <a href='pages/additional-resources.html'>Additional Resources</a></nav></header><div class='wrap'><div class='card'><h2>Prototype Framework</h2><p>Author: <b>GotMoldTwo</b></p></div><div class='card'><h3>What Is Mold</h3><a href='pages/what-is-mold.html'>Open Guide</a></div><div class='card'><h3>Is Mold Dangerous</h3><a href='pages/is-mold-dangerous.html'>Open Guide</a></div><div class='card'><h3>Why Do I Have Mold</h3><a href='pages/why-do-i-have-mold.html'>Open Guide</a></div><div class='card'><h3>How To Test For Mold</h3><a href='pages/how-to-test-for-mold.html'>Open Guide</a></div><div class='card'><h3>Can I Remove Mold</h3><a href='pages/can-i-remove-mold.html'>Open Guide</a></div><div class='card'><h3>Prevent Mold</h3><a href='pages/prevent-mold.html'>Open Guide</a></div><div class='card'><h3>Additional Resources</h3><a href='pages/additional-resources.html'>Open Guide</a></div></div><footer>©2026 GotMoldTwo</footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GotMoldTwo | Home</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --radius: 12px;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      --shadow-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: var(--card-bg);
+      border-bottom: 1px solid var(--border-color);
+      padding: 1.25rem 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+      flex: 1;
+    }
+
+    .hero-card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card h2 {
+      font-size: 1.75rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-card p {
+      color: var(--text-muted);
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 1.25rem;
+      color: var(--text-main);
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      background-color: var(--primary);
+      color: #ffffff;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--primary-hover);
+    }
+
+    footer {
+      background-color: var(--card-bg);
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+      padding: 1.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">GotMoldTwo</div>
+    <nav>
+      <a href="pages/what-is-mold.html">What Is Mold</a>
+      <a href="pages/is-mold-dangerous.html">Is Mold Dangerous</a>
+      <a href="pages/why-do-i-have-mold.html">Why Do I Have Mold</a>
+      <a href="pages/how-to-test-for-mold.html">How To Test For Mold</a>
+      <a href="pages/can-i-remove-mold.html">Can I Remove Mold</a>
+      <a href="pages/prevent-mold.html">Prevent Mold</a>
+      <a href="pages/additional-resources.html">Additional Resources</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-card">
+      <h2>Prototype Framework</h2>
+      <p>Author: <strong>GotMoldTwo</strong></p>
+    </section>
+
+    <section class="grid-container">
+      <article class="card">
+        <h3>What Is Mold</h3>
+        <a href="pages/what-is-mold.html" class="btn">Open Guide</a>
+      </article>
+
+      <article class="card">
+        <h3>Is Mold Dangerous</h3>
+        <a href="pages/is-mold-dangerous.html" class="btn">Open Guide</a>
+      </article>
+
+      <article class="card">
+        <h3>Why Do I Have Mold</h3>
+        <a href="pages/why-do-i-have-mold.html" class="btn">Open Guide</a>
+      </article>
+
+      <article class="card">
+        <h3>How To Test For Mold</h3>
+        <a href="pages/how-to-test-for-mold.html" class="btn">Open Guide</a>
+      </article>
+
+      <article class="card">
+        <h3>Can I Remove Mold</h3>
+        <a href="pages/can-i-remove-mold.html" class="btn">Open Guide</a>
+      </article>
+
+      <article class="card">
+        <h3>Prevent Mold</h3>
+        <a href="pages/prevent-mold.html" class="btn">Open Guide</a>
+      </article>
+
+      <article class="card">
+        <h3>Additional Resources</h3>
+        <a href="pages/additional-resources.html" class="btn">Open Guide</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 GotMoldTwo. All rights reserved.
+  </footer>
+
+</body>
+</html>
